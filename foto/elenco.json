@@ -1,0 +1,57 @@
+{
+ "home": [
+  {
+   "file": "01 Cassetta appena raccolta.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "file": "02 Tarocco e limoni.jpg",
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "file": "03 La famiglia in festa.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "file": "04 Omaggio a Magritte.jpg",
+   "w": 659,
+   "h": 659
+  },
+  {
+   "file": "05 Una scatola pronta a partire.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "file": "06 Cinquanta candeline.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "file": "07 Una giornata da volontari.jpg",
+   "w": 1050,
+   "h": 1400
+  }
+ ],
+ "chi-siamo": [
+  {
+   "file": "01 A tavola in cucina.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "file": "02 Compleanno in famiglia.jpg",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "file": "03 Un abbraccio.jpg",
+   "w": 1050,
+   "h": 1400
+  }
+ ],
+ "sticker": []
+}
