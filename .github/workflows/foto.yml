@@ -1,0 +1,32 @@
+name: Aggiorna le foto
+on:
+  push:
+    branches: [main]
+    paths: ['foto/**', '.github/foto.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: foto
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install --quiet pillow pillow-heif
+      - run: python .github/foto.py
+      - name: Salva e ripubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A foto
+          if git diff --cached --quiet; then echo "Niente da aggiornare"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aggiorna l'elenco delle foto"
+          git pull --rebase origin main
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
